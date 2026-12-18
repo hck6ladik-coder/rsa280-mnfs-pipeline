@@ -42,3 +42,9 @@ Self-contained, zero-dependency test suite compiling under standard GCC:
 ```bash
 make
 ./rsa280_pipeline
+
+Pure Python Live Verifier
+Runs live Pollard-Rho factorization and resultant checks without any dependencies:
+
+"Bash
+python rsa280_runner.py"
